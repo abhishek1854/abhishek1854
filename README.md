@@ -4,7 +4,7 @@
 
 🚀 **MERN Stack Developer** | Building scalable web applications with modern technologies
 
-I'm a passionate full-stack developer with hands-on experience crafting dynamic, responsive web applications. Recently graduated with BE in Computer Engineering from Government Engineering College, Modasa (CGPA: 8.16). I love turning ideas into elegant, functional solutions that make a difference.
+I'm a passionate full-stack developer with hands-on experience crafting dynamic, responsive web applications. I love turning ideas into elegant, functional solutions that make a difference.
 
 📫 **Reach me:** abhishekakabari01@gmail.com | +91 8799645680
 
